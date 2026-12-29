@@ -11,7 +11,7 @@ export default {
   verified:true,
   sessionId:{
     session_id_eligible: true,
-    'sessionIdEntry': process.env.SESSION_ID
+    'sessionIdEntry': 'process.env.SESSION_ID'
   },
   fallback:{
     has_fallback: true,
