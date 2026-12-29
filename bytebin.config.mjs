@@ -20,7 +20,10 @@ export default {
    installer:"yarn",
    '.npmrc':{
      required: true,
-     'legacy-peer-deps': true
+     options:{
+     'legacy-peer-deps': true,
+     'no-fund': true
+     },
    },
    mainEntry: "index.js",
    startUpMain: "yarn",
