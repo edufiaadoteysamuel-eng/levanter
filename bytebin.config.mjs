@@ -23,7 +23,8 @@ export default {
      required: true,
      options:{
      'legacy-peer-deps': true,
-     'no-fund': true
+     'fund': false,
+     'audit':false
      },
    },
    mainEntry: "index.js",
