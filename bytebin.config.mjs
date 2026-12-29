@@ -19,6 +19,7 @@ export default {
   },
    installer:"yarn",
    '.npmrc':{
+     hasNpmrc: false,
      required: true,
      options:{
      'legacy-peer-deps': true,
