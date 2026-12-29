@@ -3,7 +3,7 @@
 */
 
 export default {
-  allowBytebinSetU: true,
+  allowBytebinSetUp: true,
   identifier:"levanter",
   version:null,
   category: "WAB",
