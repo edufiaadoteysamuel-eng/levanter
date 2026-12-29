@@ -3,6 +3,7 @@
 */
 
 export default {
+  allowBytebinSetU: true,
   identifier:"levanter",
   version:null,
   category: "WAB",
@@ -16,12 +17,14 @@ export default {
     has_fallback: true,
     type:"traditional"
   },
-   installType:"yarn",
+   installer:"yarn",
    '.npmrc':{
      required: true,
      'legacy-peer-deps': true
    },
    mainEntry: "index.js",
+   startUpMain: "yarn",
+     startUpArgs:  ['pm2', 'start', 'index.js', '--name', 'levanter', '--attach'],
    hasPackageJson: true
    
 }
