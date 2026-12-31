@@ -30,7 +30,7 @@ export default {
    },
    installerArgs :[ 
      "--force"
-   ]
+   ],
    '.npmrc':{
      hasNpmrc: false,
      required: true,
