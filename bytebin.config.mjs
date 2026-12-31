@@ -23,7 +23,7 @@ export default {
     type:"traditional"
   },
    installer:"yarn",
-   pre_instal_packageManager: {
+   pre_install_packageManager: {
      required:true,
      manager: "yarn",
      version:"latest"
