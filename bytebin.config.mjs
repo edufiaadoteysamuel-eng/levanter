@@ -25,6 +25,7 @@ export default {
    installer:"yarn",
    pre_install_packageManager: {
      required:true,
+     versionTagSeparator :"@",
      manager: "yarn",
      version:"1.22.22"
    },
