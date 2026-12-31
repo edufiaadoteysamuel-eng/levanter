@@ -35,13 +35,6 @@ export default {
    },
    mainEntry: String(path.join(__dirname,".","index.js")),
    startUpMain: "yarn",
-     startUpArgs: [ 
-       "pm2",
-       "start", 
-       ".",
-       "--attach",
-       "--name",
-       "levanter"
-     ],
+     startUpArgs: ['pm2', 'start', 'index.js', '--name', 'levanter', '--attach'],
    hasPackageJson: true 
 }
