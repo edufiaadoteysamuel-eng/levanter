@@ -10,7 +10,7 @@ var __dirname = dirname(fileURLToPath(import.meta.url));
 export default {
   allowBytebinSetUp: true,
   identifier:"levanter",
-  version:null,
+  version: null,
   category: "WAB",
   syntax: "normal",
   verified:true,
@@ -23,6 +23,13 @@ export default {
     type:"traditional"
   },
    installer:"yarn",
+   pre_instal_packageManager: {
+     required:true,
+     manager: "yarn"
+   },
+   installerArgs :{
+     "--force"
+   }
    '.npmrc':{
      hasNpmrc: false,
      required: true,
@@ -33,6 +40,7 @@ export default {
      'audit':false
      },
    },
+   
    mainEntry: String(path.join(__dirname,".","index.js")),
    startUpMain: "yarn",
      startUpArgs: ['pm2', 'start', 'index.js', '--name', 'levanter', '--attach'],
