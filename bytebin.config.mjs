@@ -25,7 +25,8 @@ export default {
    installer:"yarn",
    pre_instal_packageManager: {
      required:true,
-     manager: "yarn"
+     manager: "yarn",
+     version:"latest"
    },
    installerArgs :{
      "--force"
