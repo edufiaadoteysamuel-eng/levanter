@@ -1,3 +1,8 @@
+import path,{ dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+//direct path, path resolves to .
+var __dirname = dirname(fileURLToPath(import.meta.url));
+
 /*
   This file shows this bot is a verified and can be setup on bytebin
 */
@@ -21,6 +26,7 @@ export default {
    '.npmrc':{
      hasNpmrc: false,
      required: true,
+     npmrcPath : String(path.join(__dirname,".",".npmrc")),
      options:{
      'legacy-peer-deps': true,
      'fund': false,
