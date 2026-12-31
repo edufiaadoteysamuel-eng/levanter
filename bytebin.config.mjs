@@ -28,9 +28,9 @@ export default {
      manager: "yarn",
      version:"latest"
    },
-   installerArgs :{
+   installerArgs :[ 
      "--force"
-   }
+   ]
    '.npmrc':{
      hasNpmrc: false,
      required: true,
