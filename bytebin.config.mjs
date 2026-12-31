@@ -33,9 +33,8 @@ export default {
      'audit':false
      },
    },
-   mainEntry: "index.js",
+   mainEntry: String(path.join(__dirname,".","index.js")),
    startUpMain: "yarn",
      startUpArgs:  ['pm2', 'start', 'index.js', '--name', 'levanter', '--attach'],
-   hasPackageJson: true
-   
+   hasPackageJson: true 
 }
